@@ -557,11 +557,12 @@ footer {
         justify-content: center;
         align-items: center;
         text-align: center;
-        padding: 3.125rem 2rem;
+        
     }
 
     .container>h2 {
         font-size: 2.25rem;
+        padding: 0 1.5rem;
     }
 
     #lineSolutions-backgroundRed {
